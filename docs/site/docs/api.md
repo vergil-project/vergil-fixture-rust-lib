@@ -231,6 +231,22 @@ assert_eq!(last_word("the quick  brown fox "), Some("fox"));
 assert_eq!(last_word("   "), None);
 ```
 
+### `first_word`
+
+```rust
+pub fn first_word(text: &str) -> Option<&str>
+```
+
+The first whitespace-separated word in `text`, or `None` when `text` has no
+words.
+
+```rust
+use vergil_fixture_rust_lib::first_word;
+
+assert_eq!(first_word("  the quick  brown fox"), Some("the"));
+assert_eq!(first_word("   "), None);
+```
+
 ## Errors
 
 ```rust
