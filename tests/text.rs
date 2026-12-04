@@ -1,8 +1,8 @@
 //! Tests for the text functions.
 
 use vergil_fixture_rust_lib::{
-    first_word, initials, is_palindrome, last_word, letter_count, longest_word, reverse_words,
-    shortest_word, title_case, unique_word_count, word_count, word_lengths,
+    first_word, initials, is_palindrome, last_word, letter_count, longest_word, nth_word,
+    reverse_words, shortest_word, title_case, unique_word_count, word_count, word_lengths,
 };
 
 #[test]
@@ -278,4 +278,31 @@ fn first_word_splits_on_any_whitespace() {
 fn first_word_of_blank_text_is_none() {
     assert_eq!(first_word(""), None);
     assert_eq!(first_word(" \n\t "), None);
+}
+
+#[test]
+fn nth_word_finds_the_nth_word() {
+    assert_eq!(nth_word("the quick  brown fox", 2), Some("brown"));
+}
+
+#[test]
+fn nth_word_zero_is_the_first_word() {
+    assert_eq!(nth_word("  the quick", 0), Some("the"));
+}
+
+#[test]
+fn nth_word_out_of_range_is_none() {
+    assert_eq!(nth_word("Ada Lovelace", 2), None);
+    assert_eq!(nth_word("Ada Lovelace", 1), Some("Lovelace"));
+}
+
+#[test]
+fn nth_word_splits_on_any_whitespace() {
+    assert_eq!(nth_word(" \n\t  a\tbb\nccc ", 2), Some("ccc"));
+}
+
+#[test]
+fn nth_word_of_blank_text_is_none() {
+    assert_eq!(nth_word("", 0), None);
+    assert_eq!(nth_word(" \n\t ", 0), None);
 }
