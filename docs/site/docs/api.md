@@ -247,6 +247,22 @@ assert_eq!(first_word("  the quick  brown fox"), Some("the"));
 assert_eq!(first_word("   "), None);
 ```
 
+### `nth_word`
+
+```rust
+pub fn nth_word(text: &str, n: usize) -> Option<&str>
+```
+
+The zero-based `n`th whitespace-separated word in `text`, or `None` when
+`text` has fewer than `n + 1` words.
+
+```rust
+use vergil_fixture_rust_lib::nth_word;
+
+assert_eq!(nth_word("the quick  brown fox", 2), Some("brown"));
+assert_eq!(nth_word("the quick  brown fox", 4), None);
+```
+
 ## Errors
 
 ```rust

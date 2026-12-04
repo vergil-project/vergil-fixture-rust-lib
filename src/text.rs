@@ -198,3 +198,17 @@ pub fn last_word(text: &str) -> Option<&str> {
 pub fn first_word(text: &str) -> Option<&str> {
     text.split_whitespace().next()
 }
+
+/// The zero-based `n`th whitespace-separated word in `text`, or `None` when
+/// `text` has fewer than `n + 1` words.
+///
+/// ```
+/// use vergil_fixture_rust_lib::nth_word;
+///
+/// assert_eq!(nth_word("the quick  brown fox", 2), Some("brown"));
+/// assert_eq!(nth_word("the quick  brown fox", 4), None);
+/// ```
+#[must_use]
+pub fn nth_word(text: &str, n: usize) -> Option<&str> {
+    text.split_whitespace().nth(n)
+}
