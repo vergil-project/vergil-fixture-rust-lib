@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.11] - 2026-12-04
+
+### Chores
+
+- cargo update
+- sync the managed files with the released templates (#121)
+- sync the managed files with the released templates (#122)
+
+### Documentation
+
+- document first_word in the README and API page (#120)
+
+### Features
+
+- add nth_word to return the nth word of a text (#126)
+
 ## [0.1.10] - 2026-11-28
 
 ### Chores
