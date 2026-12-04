@@ -36,7 +36,8 @@ release and the docs site. The fixture exercises:
 Its public API is made up of the functions `greet`, `parse_greeting`,
 `word_count`, `initials`, `reverse_words`, `longest_word`, `letter_count`,
 `title_case`, `is_palindrome`, `shortest_word`, `unique_word_count`,
-`word_lengths` and `last_word`, plus the `Greeting` and `Error` types.
+`word_lengths`, `last_word`, `first_word` and `nth_word`, plus the `Greeting`
+and `Error` types.
 
 ## Getting Started
 
