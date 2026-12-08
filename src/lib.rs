@@ -26,5 +26,6 @@ pub use error::Error;
 pub use greeting::{Greeting, greet, parse_greeting};
 pub use text::{
     first_word, initials, is_palindrome, last_word, letter_count, longest_word, nth_word,
-    reverse_words, shortest_word, title_case, unique_word_count, word_count, word_lengths,
+    reverse_words, second_word, shortest_word, title_case, unique_word_count, word_count,
+    word_lengths,
 };

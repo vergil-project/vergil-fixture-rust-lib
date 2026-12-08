@@ -212,3 +212,17 @@ pub fn first_word(text: &str) -> Option<&str> {
 pub fn nth_word(text: &str, n: usize) -> Option<&str> {
     text.split_whitespace().nth(n)
 }
+
+/// The second whitespace-separated word in `text`, or `None` when `text` has
+/// fewer than two words.
+///
+/// ```
+/// use vergil_fixture_rust_lib::second_word;
+///
+/// assert_eq!(second_word("the quick  brown fox"), Some("quick"));
+/// assert_eq!(second_word("alone"), None);
+/// ```
+#[must_use]
+pub fn second_word(text: &str) -> Option<&str> {
+    text.split_whitespace().nth(1)
+}
