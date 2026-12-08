@@ -263,6 +263,22 @@ assert_eq!(nth_word("the quick  brown fox", 2), Some("brown"));
 assert_eq!(nth_word("the quick  brown fox", 4), None);
 ```
 
+### `second_word`
+
+```rust
+pub fn second_word(text: &str) -> Option<&str>
+```
+
+The second whitespace-separated word in `text`, or `None` when `text` has
+fewer than two words.
+
+```rust
+use vergil_fixture_rust_lib::second_word;
+
+assert_eq!(second_word("the quick  brown fox"), Some("quick"));
+assert_eq!(second_word("alone"), None);
+```
+
 ## Errors
 
 ```rust

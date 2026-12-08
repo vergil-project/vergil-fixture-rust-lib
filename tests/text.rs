@@ -2,7 +2,8 @@
 
 use vergil_fixture_rust_lib::{
     first_word, initials, is_palindrome, last_word, letter_count, longest_word, nth_word,
-    reverse_words, shortest_word, title_case, unique_word_count, word_count, word_lengths,
+    reverse_words, second_word, shortest_word, title_case, unique_word_count, word_count,
+    word_lengths,
 };
 
 #[test]
@@ -305,4 +306,25 @@ fn nth_word_splits_on_any_whitespace() {
 fn nth_word_of_blank_text_is_none() {
     assert_eq!(nth_word("", 0), None);
     assert_eq!(nth_word(" \n\t ", 0), None);
+}
+
+#[test]
+fn second_word_finds_the_second_word() {
+    assert_eq!(second_word("the quick  brown fox"), Some("quick"));
+}
+
+#[test]
+fn second_word_of_one_word_is_none() {
+    assert_eq!(second_word("Ada"), None);
+}
+
+#[test]
+fn second_word_splits_on_any_whitespace() {
+    assert_eq!(second_word(" \n\t  a\tbb\nccc "), Some("bb"));
+}
+
+#[test]
+fn second_word_of_blank_text_is_none() {
+    assert_eq!(second_word(""), None);
+    assert_eq!(second_word(" \n\t "), None);
 }
